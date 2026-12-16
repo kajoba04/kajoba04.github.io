@@ -1,0 +1,134 @@
+/* This file is separate from the Bootstrap stylesheet and was created for the scratch page. */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f3f0e8;
+    color: #17232d;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.65;
+}
+
+.hero {
+    padding: 80px 20px 58px;
+    background-color: #2f135c;
+    color: #ffffff;
+    text-align: center;
+}
+
+.eyebrow {
+    margin: 0;
+    color: #f4c542;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 0.18em;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+h1 {
+    margin: 8px 0;
+    font-size: clamp(2.5rem, 7vw, 4.8rem);
+}
+
+h2 {
+    margin-top: 0;
+    color: #2f135c;
+}
+
+.intro {
+    max-width: 650px;
+    margin: 0 auto 24px;
+    font-size: 1.1rem;
+}
+
+.page-nav, .footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+a {
+    color: #2f135c;
+    font-weight: bold;
+}
+
+.page-nav a, .footer-nav a {
+    padding: 8px 12px;
+    border-radius: 5px;
+    background-color: #ffffff;
+    text-decoration: none;
+}
+
+.page-nav a:hover, .footer-nav a:hover {
+    background-color: #f4c542;
+    color: #17232d;
+}
+
+.content-card, .video-card, .tableau-card {
+    width: min(900px, calc(100% - 32px));
+    margin: 32px auto;
+    padding: 32px;
+    border-radius: 10px;
+    background-color: #ffffff;
+    box-shadow: 0 4px 16px rgba(23, 35, 45, 0.12);
+}
+
+.stadium-image {
+    display: block;
+    width: 100%;
+    max-height: 420px;
+    margin: 20px 0;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.video-wrap, .tableau-wrap {
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #17232d;
+}
+
+.video-wrap {
+    position: relative;
+    padding-bottom: 56.25%;
+}
+
+.video-wrap iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.tableau-wrap iframe {
+    display: block;
+    width: 100%;
+    height: 720px;
+    border: 0;
+}
+
+.footer-nav {
+    padding: 30px 20px;
+    background-color: #17232d;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding-top: 55px;
+    }
+
+    .content-card, .video-card, .tableau-card {
+        padding: 22px;
+    }
+
+    .tableau-wrap iframe {
+        height: 580px;
+    }
+}
